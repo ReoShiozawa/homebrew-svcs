@@ -2,7 +2,7 @@ class Svcs < Formula
   desc "Simple Version Control System - Educational Git-like VCS in C"
   homepage "https://github.com/ReoShiozawa/svcs"
   url "https://github.com/ReoShiozawa/svcs/archive/refs/tags/v1.0-alpha.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5" 
+  sha256 "bb8ddea7c5d512af60c9963faab6e6336e304d947d68b16d3814abeece685675"
   license "MIT"
   head "https://github.com/ReoShiozawa/svcs.git", branch: "main"
 
